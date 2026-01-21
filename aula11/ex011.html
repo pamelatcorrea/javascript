@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>De que país tu é?</title>
+</head>
+<body>
+    <h1>Brasileiro ou Estrangeiro?</h1>
+    Teu país: <input type="text" name="txtpaís" id="txtpaís">
+    <input type="button" value="Bora saber!" onclick="calcular()">
+    <div id="res"></div>
+
+    <script>
+        function calcular() {
+            var pais = window.document.getElementById('txtpaís').value
+            var res = window.document.getElementById('res')
+            res.innerHTML = `Que legal! Tu é do país ${pais}!<br>`
+            if (pais == 'Brasil') {
+                res.innerHTML += `Então tu é Brasileiro, viva o Brasil!<br>`
+            } else {
+                res.innerHTML += `Poxa, que pena, tão triste não ser Brasileiro.<br>`
+            }
+            res.innerHTML += `O importante é nos respeitarmos!`
+        }
+    </script>
+</body>
+</html>
