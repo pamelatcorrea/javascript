@@ -20,17 +20,7 @@ section {
 }
 
 div {
-    text-align: center;
     padding: 8px;
-}
-
-section > div > img {
-  width: 200px;
-  aspect-ratio: 1/1; /*foto quadrada*/
-  object-fit: cover;
-  border-radius: 50%; /*ficar redonda*/
-  display: block;
-  margin: auto;
 }
 
 footer {
